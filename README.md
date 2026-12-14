@@ -2,7 +2,7 @@
 
 🌐 Live Website
 
-"Click here to visit SmartMark Attendance" (https://rollcall-blue-dashboard.lovable.app)
+"Click here to visit SmartMark Attendance" https://lovable.dev/preview/GVLH36yqTdnVDSeua3WUCet8LqE7gVug
 
 📌 About the Project
 
