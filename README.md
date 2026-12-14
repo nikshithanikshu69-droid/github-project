@@ -45,4 +45,4 @@ Development Platform: Lovable AI
 
 🔗 Project Link
 
-https://rollcall-blue-dashboard.lovable.app
+ https://lovable.dev/preview/GVLH36yqTdnVDSeua3WUCet8LqE7gVug
